@@ -1,73 +1,120 @@
-# Welcome to your Lovable project
+# 🧠 SkillForge AI
 
-## Project info
+SkillForge AI is an AI-powered holistic skill development platform built for CSE students to master coding, aptitude, and communication skills in one unified system. With AI-driven mock interviews, personalized roadmaps, and real-time progress tracking, it prepares students for interviews and career success with confidence.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+- **🤖 AI Mock Interview System** — Practice with AI-generated interview questions and get real-time feedback on your responses
+- **🗣 Communication Skills Analysis** — Analyze and improve verbal communication through structured exercises
+- **🧭 Personalized Roadmap Generator** — AI-powered learning paths tailored to your skills and career goals
+- **💻 Coding Practice Dashboard** — Solve coding problems with an integrated code editor and track your progress
+- **🧠 Aptitude Training Section** — Sharpen quantitative and logical reasoning skills with curated practice sets
+- **🤖 Smart Website AI Assistant** — Get instant help and guidance throughout your learning journey
+- **🔐 Firebase Authentication** — Secure login and signup with email/password authentication
+- **🛡 Protected Dashboard** — Secured routes ensuring only authenticated users access core features
+- **📊 Progress Tracking & Analytics** — Visual dashboards to monitor your growth across all skill areas
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 📸 Screenshots
 
-Changes made via Lovable will be committed automatically to this repo.
+### 🏠 Landing Page
 
-**Use your preferred IDE**
+<p align="center">
+  <img src="/screenshot/landing.png" width="850"/>
+</p>
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 📊 Dashboard
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+<p align="center">
+  <img src="/screenshot/dashboard.png" width="850"/>
+</p>
 
-Follow these steps:
+### 🤖 AI Assistant
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+<p align="center">
+  <img src="/screenshot/assistant.png" width="850"/>
+</p>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### 🔐 Authentication
 
-# Step 3: Install the necessary dependencies.
-npm i
+<p align="center">
+  <img src="/screenshot/auth.png" width="850"/>
+</p>
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+---
+
+## 🛠 Tech Stack
+
+- ⚛ React (Vite)
+- 🟦 TypeScript
+- 🎨 Tailwind CSS
+- 🔥 Firebase Authentication
+- 🧠 Context API
+- 🔁 React Router v6
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+├── components/
+│   ├── ui/                 # shadcn-ui components
+│   ├── communication/     # Communication skills components
+│   ├── AIChatbot.tsx      # AI Assistant component
+│   └── NavLink.tsx        # Navigation component
+├── contexts/
+│   └── AuthContext.tsx    # Firebase authentication context
+├── hooks/                  # Custom React hooks
+├── lib/
+│   ├── firebase.ts        # Firebase configuration
+│   └── utils.ts           # Utility functions
+├── pages/
+│   ├── Index.tsx          # Landing page
+│   ├── Dashboard.tsx      # Main dashboard
+│   ├── Login.tsx          # Login page
+│   ├── Signup.tsx         # Signup page
+│   ├── Problems.tsx       # Coding practice
+│   ├── Aptitude.tsx       # Aptitude training
+│   ├── Roadmap.tsx        # Personalized roadmap
+│   └── Editor.tsx         # Code editor
+├── App.tsx                # Main application component
+└── main.tsx               # Application entry point
+```
+
+---
+
+## 🏃‍♂️ How to Run Locally
+
+```bash
+# Clone the repository
+git clone <your-repo-url>
+
+# Navigate to project directory
+cd <project-directory>
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🌟 Hackathon Value Proposition
 
-**Use GitHub Codespaces**
+SkillForge AI addresses a critical gap in technical education by providing a unified platform that prepares CSE students for the real world. Unlike fragmented learning tools, it combines AI-driven mock interviews, personalized learning roadmaps, and comprehensive skill assessment in one place. The platform's AI assistant provides instant support, while progress analytics help students identify weak areas and improve systematically. By integrating coding practice, aptitude training, and communication skills development, SkillForge AI gives students the confidence and competence needed to crack technical interviews and succeed in their careers.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 🔮 Future Enhancements
 
-This project is built with:
+- **LLM Integration** — Advanced AI capabilities for more personalized learning experiences
+- **Firestore User Analytics** — Cloud-based analytics for tracking progress across devices
+- **Google Sign-In** — One-click authentication using Google accounts
+- **Advanced Performance Insights** — Detailed analytics and recommendations for skill improvement
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
