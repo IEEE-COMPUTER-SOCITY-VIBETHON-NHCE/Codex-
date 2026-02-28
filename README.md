@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # 🧠 SkillForge AI
+=======
+# Welcome to our SkillFroge Ai project
+>>>>>>> 5348c2bc162db911b7c40c4ce46ff4e266f6f18f
 
 SkillForge AI is an AI-powered holistic skill development platform built for CSE students to master coding, aptitude, and communication skills in one unified system. With AI-driven mock interviews, personalized roadmaps, and real-time progress tracking, it prepares students for interviews and career success with confidence.
 
