@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Welcome to our SkillFroge Ai project
 
 ## Project info
 
