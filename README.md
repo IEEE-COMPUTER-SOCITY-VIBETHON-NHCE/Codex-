@@ -27,25 +27,25 @@ SkillForge AI is an AI-powered holistic skill development platform built for CSE
 ### 🏠 Landing Page
 
 <p align="center">
-  <img src="/screenshot/landing.png" width="850"/>
+  <img src="public/screenshot/landing.png" width="850"/>
 </p>
 
 ### 📊 Dashboard
 
 <p align="center">
-  <img src="/screenshot/dashboard.png" width="850"/>
+  <img src="public/screenshot/dashboard.png" width="850"/>
 </p>
 
 ### 🤖 AI Assistant
 
 <p align="center">
-  <img src="/screenshot/assistant.png" width="850"/>
+  <img src="public/screenshot/assistant.png" width="850"/>
 </p>
 
 ### 🔐 Authentication
 
 <p align="center">
-  <img src="/screenshot/auth.png" width="850"/>
+  <img src="public/screenshot/auth.png" width="850"/>
 </p>
 
 ---
